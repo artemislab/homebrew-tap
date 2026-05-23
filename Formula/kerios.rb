@@ -13,20 +13,20 @@ class Kerios < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/artemislab/kerios/releases/download/v0.1.0/kerios-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "361f532a1e51b0853d1097923e9e7e23ceb93a368f9fe120b7cfb25c4d2902c0"
+      sha256 "df587a6a5aed1714d9a75886db8abcdcb516ff86431e59854231392289258679"
     else
       url "https://github.com/artemislab/kerios/releases/download/v0.1.0/kerios-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ad16d93cb842ff8b06fcefb708307252dc0ee31fb05ab8e3ce66f4105a08895c"
+      sha256 "904cdc7a384e8337fb2d24219315cec8ff17ba26061c36a101bdd507a32efaf2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/artemislab/kerios/releases/download/v0.1.0/kerios-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0b1e6cc0dbf05fc037b5a4e554c4473d215a8e8242e726988857f96803961192"
+      sha256 "cdd9ae47c505483370a192e14dbef65763f95e1234ca3fe992fca1b9e7a60b17"
     else
       url "https://github.com/artemislab/kerios/releases/download/v0.1.0/kerios-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eff470bed253043452bc254480d9a26663621a3191ec836e82562f3ce9475d4c"
+      sha256 "25d6ccdc512ab58a42117f1cfa073167d60eaf457cd695ef6e3966c163d8ac91"
     end
   end
 
